@@ -1,0 +1,50 @@
+﻿  벽돌깨기.cpp
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(109,14): warning C4305: '=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(130,19): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(130,16): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(160,26): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(171,26): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(184,30): warning C4305: '=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(186,26): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(189,51): warning C4244: '인수': 'double'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(189,19): warning C4244: '인수': 'double'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(276,27): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(344,27): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(387,14): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(388,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(389,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(390,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(391,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(393,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(394,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(395,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(396,16): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(471,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(472,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(523,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(524,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(629,35): warning C4305: '인수': 'double'에서 'GLclampf'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(637,20): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(638,33): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(650,32): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(650,24): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(651,38): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(651,24): warning C4244: '인수': 'int'에서 'GLfloat'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(680,26): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(729,28): warning C4305: '인수': 'double'에서 'GLfloat'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(767,38): warning C4305: '인수': 'double'에서 'GLclampf'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(774,38): warning C4305: '인수': 'double'에서 'GLclampf'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(788,36): warning C4305: '인수': 'double'에서 'GLclampf'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(899,22): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(900,22): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(901,18): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(908,22): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(909,22): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(910,18): warning C4305: '+=': 'double'에서 'float'(으)로 잘립니다.
+C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\벽돌깨기.cpp(960,34): warning C4326: 'main'의 반환 형식이 'int'이어야 하는데 'void'입니다.
+  코드를 생성하고 있습니다.
+  133 of 133 functions (100.0%) were compiled.
+    126 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  코드를 생성했습니다.
+  cg_pro.vcxproj -> C:\Users\Jik\OneDrive\Desktop\그래픽스\비주얼_프로젝트_CG\cg_pro\Release\cg_pro.exe
